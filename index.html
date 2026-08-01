@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shuaib Abdulhaqq Omeiza — Frontend Developer</title>
     <meta
       name="description"
       content="Portfolio of Shuaib Abdulhaqq Omeiza, a frontend developer building clean, accessible interfaces."
     />
-    <title>Shuaib Abdulhaqq Omeiza — Frontend Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,20 +15,23 @@
       href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <!-- SITE HEADER -->
+    <!--  HEADER  -->
     <header class="site-header">
-      <!-- SITE LOGO -->
       <div class="container header-inner">
-        <a href="#hero" class="logo" aria-label="Shuaib Abdulhaqq Omeiza - Home"
-          ><span class="logo-script">Shuaib<span class="logo-dot">.</span></span
-          ><span class="logo-sub">Abdulhaqq Omeiza</span></a
+        <a
+          href="#hero"
+          class="logo"
+          aria-label="Shuaib Abdulhaqq Omeiza — Home"
         >
+          <span class="logo-script">Shuaib<span class="logo-dot">.</span></span>
+          <span class="logo-sub">Abdulhaqq Omeiza</span>
+        </a>
 
-        <!-- SITE MAIN NAVIGATION -->
-        <nav class="main-nav" aria-label="primary">
+        <nav class="main-nav" aria-label="Primary">
           <ul>
             <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#projects" class="nav-link">Projects</a></li>
@@ -37,12 +40,8 @@
           </ul>
         </nav>
 
-        <!-- HEADER CTA  -->
-        <a
-          href="#contact"
-          class="btn btn-outline btn-nav"
-          aria-label="header cta"
-          >Let's Talk
+        <a href="#contact" class="btn btn-outline btn-nav">
+          Let's Talk
           <svg
             class="icon"
             viewBox="0 0 24 24"
@@ -57,31 +56,120 @@
             <polyline points="12 5 19 12 12 19"></polyline>
           </svg>
         </a>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Open menu"
+        >
+          <span class="menu-icon">
+            <svg
+              class="menu-icon-open"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg
+              class="menu-icon-close"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <!--  MOBILE MENU  -->
+      <div id="mobileMenu" class="mobile-menu">
+        <div class="container mobile-menu-inner">
+          <nav aria-label="Mobile">
+            <ul class="mobile-nav-list">
+              <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+              <li><a href="#about" class="mobile-nav-link">About</a></li>
+              <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+              <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+              <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <a href="#contact" class="btn btn-primary mobile-menu-cta">
+            Let's Talk
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <div class="mobile-menu-socials">
+            <a
+              href="https://github.com/MRxhaqq"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mobile-menu-social-link"
+            >
+              GitHub
+            </a>
+            <span class="mobile-menu-social-dot" aria-hidden="true">·</span>
+            <a
+              href="https://www.linkedin.com/in/abdulhaqq-shuaib-56769239b"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mobile-menu-social-link"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
       </div>
     </header>
 
-    <!-- MAIN  -->
     <main>
       <!-- HERO SECTION -->
-      <section class="hero" id="hero">
+      <section id="hero" class="hero">
         <div class="container hero-inner">
-          <!-- HERO CONTENT -->
           <div class="hero-content">
             <p class="eyebrow">
-              <span class="eyebrow-dot" aria-hidden="true"></span> Aspiring
+              <span class="eyebrow-dot" aria-hidden="true"></span>Aspiring
               Frontend Developer
             </p>
 
             <h1 class="hero-heading">
-              <span class="typed-text" id="typedText"
+              <span id="typedText" class="typed-text"
                 >I'm a curious Frontend Engineer.</span
               ><span
-                class="typed-cursor"
                 id="typedCursor"
+                class="typed-cursor"
                 aria-hidden="true"
               ></span>
             </h1>
-
+            <!-- Screen-reader gets one stable sentence instead of the animated, constantly-changing text -->
             <p class="sr-only">
               Aspiring frontend developer, curious about building things on the
               web.
@@ -96,8 +184,8 @@
             </p>
 
             <div class="hero-ctas">
-              <a href="#projects" class="btn btn-primary"
-                >View Projects
+              <a href="#projects" class="btn btn-primary">
+                View Projects
                 <svg
                   class="icon"
                   viewBox="0 0 24 24"
@@ -112,8 +200,8 @@
                   <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
-              <a href="#contact" class="btn btn-outline"
-                >Get In Touch
+              <a href="#contact" class="btn btn-outline">
+                Get In Touch
                 <svg
                   class="icon"
                   viewBox="0 0 24 24"
@@ -131,7 +219,6 @@
             </div>
           </div>
 
-          <!-- HERO VISUAL -->
           <div class="hero-visual" aria-hidden="true">
             <svg
               viewBox="0 0 800 800"
@@ -1020,7 +1107,7 @@
       </section>
 
       <!-- ABOUT SECTION -->
-      <section class="about" id="about">
+      <section id="about" class="about">
         <div class="container about-inner">
           <p class="section-marker">01 / About</p>
           <h2 class="about-heading">A little about my journey</h2>
@@ -1192,6 +1279,7 @@
                 />
               </svg>
             </div>
+
             <div class="about-text">
               <p>
                 I'm Shuaib Abdulhaqq Omeiza, a frontend developer who enjoys
@@ -1217,7 +1305,7 @@
           </div>
 
           <div class="skills-strip">
-            <p class="skills-label">Currently Working With</p>
+            <p class="skills-label">Currently working with</p>
             <ul class="skills-list">
               <li class="skill-pill">HTML</li>
               <li class="skill-pill">CSS</li>
@@ -1226,6 +1314,7 @@
               <li class="skill-pill">GitHub</li>
               <li class="skill-pill">VS Code</li>
             </ul>
+
             <p class="skills-label skills-label-next">
               Next on my learning path
             </p>
@@ -1234,8 +1323,8 @@
             </ul>
           </div>
 
-          <a href="#projects" aria-label="about link" class="about-link"
-            >Explore what I've been building
+          <a href="#projects" class="about-link">
+            Explore what I've been building
             <svg
               class="icon"
               viewBox="0 0 24 24"
@@ -1253,24 +1342,26 @@
         </div>
       </section>
 
-      <!-- PROJECT SECTION -->
+      <!-- PROJECTS SECTION -->
       <section id="projects" class="projects">
         <div class="container projects-inner">
-          <p class="section-marker">02 / What I've Built</p>
+          <p class="section-marker">03 / What I've Built</p>
           <h2 class="projects-heading">A selection of things I've built</h2>
           <p class="projects-subhead">
             A few projects I've worked on while learning and growing as a
             frontend developer.
           </p>
+
           <div class="project-grid">
+            <!-- Project 01 -->
             <article class="project-card">
               <div class="project-card-image project-card-image-fill">
                 <img
-                  src="./assets/images/personal-portfolio-hero-section.png"
-                  alt="Shuaib Abdulhaqq Omeiza Portfolio Website Hero Section Screenshot"
+                  src="./images/personal-portfolio-hero-section.png"
+                  alt="Screenshot of the hero section of Shuaib's personal portfolio website"
                   loading="lazy"
                 />
-                <span class="corner-image-icon" aria-hidden="true">↗</span>
+                <span class="image-corner-icon" aria-hidden="true">↗</span>
               </div>
 
               <div class="project-card-body">
@@ -1280,21 +1371,21 @@
                   A personal portfolio built to showcase my journey, projects,
                   and growing skills as a frontend developer.
                 </p>
-
-                <ul class="project-tech">
+                <ul class="project-tags">
                   <li class="tech-pill">HTML</li>
                   <li class="tech-pill">CSS</li>
                   <li class="tech-pill">Git</li>
                 </ul>
-
                 <div class="project-links">
-                  <a href="#hero" class="project-link">Live Preview →</a>
-                  <a href="#hero" class="project-link">View Code ↗</a>
+                  <a href="#" class="project-link">Live Preview →</a>
+                  <a href="#" class="project-link">View Code ↗</a>
                 </div>
               </div>
             </article>
+
+            <!-- Project 02 -->
             <article class="project-card">
-              <div class="project-card-image project-card-image-fill">
+              <div class="project-card-image">
                 <svg
                   viewBox="0 0 400 250"
                   xmlns="http://www.w3.org/2000/svg"
@@ -1591,7 +1682,7 @@
                     />
                   </g>
                 </svg>
-                <span class="corner-image-icon" aria-hidden="true">↗</span>
+                <span class="image-corner-icon" aria-hidden="true">↗</span>
               </div>
 
               <div class="project-card-body">
@@ -1601,21 +1692,21 @@
                   A clean e-commerce interface designed to present products
                   clearly and create a simple, intuitive browsing experience.
                 </p>
-
-                <ul class="project-tech">
+                <ul class="project-tags">
                   <li class="tech-pill">HTML</li>
                   <li class="tech-pill">CSS</li>
                   <li class="tech-pill">Git</li>
                 </ul>
-
                 <div class="project-links">
-                  <a href="#hero" class="project-link">Live Preview →</a>
-                  <a href="#hero" class="project-link">View Code ↗</a>
+                  <a href="#" class="project-link">Live Preview →</a>
+                  <a href="#" class="project-link">View Code ↗</a>
                 </div>
               </div>
             </article>
+
+            <!-- Project 03 -->
             <article class="project-card">
-              <div class="project-card-image project-card-image-fill">
+              <div class="project-card-image">
                 <svg
                   viewBox="0 0 400 250"
                   xmlns="http://www.w3.org/2000/svg"
@@ -1761,7 +1852,7 @@
                     />
                   </g>
                 </svg>
-                <span class="corner-image-icon" aria-hidden="true">↗</span>
+                <span class="image-corner-icon" aria-hidden="true">↗</span>
               </div>
 
               <div class="project-card-body">
@@ -1771,16 +1862,14 @@
                   A navigation concept designed to help travelers find their way
                   around unfamiliar cities using public transportation.
                 </p>
-
-                <ul class="project-tech">
+                <ul class="project-tags">
                   <li class="tech-pill">HTML</li>
                   <li class="tech-pill">CSS</li>
                   <li class="tech-pill">Git</li>
                 </ul>
-
                 <div class="project-links">
-                  <a href="#hero" class="project-link">Live Preview →</a>
-                  <a href="#hero" class="project-link">View Code ↗</a>
+                  <a href="#" class="project-link">Live Preview →</a>
+                  <a href="#" class="project-link">View Code ↗</a>
                 </div>
               </div>
             </article>
@@ -1791,12 +1880,13 @@
       <!-- SKILLS SECTION -->
       <section id="skills" class="skills">
         <div class="container skills-inner">
-          <p class="section-marker">03 / My Toolkit</p>
+          <p class="section-marker">04 / My Toolkit</p>
           <h2 class="skills-heading">The tools I use to build</h2>
           <p class="skills-subhead">
             The technologies and tools I'm currently using as I learn, build,
             and grow as a frontend developer.
           </p>
+
           <div class="toolkit-grid">
             <div class="toolkit-panel">
               <p class="toolkit-panel-title">Core Technologies</p>
@@ -1811,8 +1901,9 @@
                   <p class="toolkit-desc">
                     Building semantic, accessible structures for the web.
                   </p>
-                  <span class="toolkit-coner-icon">↗</span>
+                  <span class="toolkit-corner-icon" aria-hidden="true">↗</span>
                 </div>
+
                 <div class="toolkit-card">
                   <span
                     class="toolkit-icon toolkit-icon-emerald"
@@ -1823,10 +1914,11 @@
                   <p class="toolkit-desc">
                     Creating clean layouts and interfaces with modern CSS.
                   </p>
-                  <span class="toolkit-coner-icon">↗</span>
+                  <span class="toolkit-corner-icon" aria-hidden="true">↗</span>
                 </div>
               </div>
             </div>
+
             <div class="toolkit-panel">
               <p class="toolkit-panel-title">Development Tools</p>
               <div class="toolkit-cards">
@@ -1840,8 +1932,9 @@
                   <p class="toolkit-desc">
                     Tracking changes and managing my development workflow.
                   </p>
-                  <span class="toolkit-coner-icon">↗</span>
+                  <span class="toolkit-corner-icon" aria-hidden="true">↗</span>
                 </div>
+
                 <div class="toolkit-card">
                   <span
                     class="toolkit-icon toolkit-icon-muted"
@@ -1852,11 +1945,12 @@
                   <p class="toolkit-desc">
                     Hosting projects and collaborating through version control.
                   </p>
-                  <span class="toolkit-coner-icon">↗</span>
+                  <span class="toolkit-corner-icon" aria-hidden="true">↗</span>
                 </div>
+
                 <div class="toolkit-card toolkit-card-wide">
                   <span
-                    class="toolkit-icon toolkit-icon-muted"
+                    class="toolkit-icon toolkit-icon-emerald"
                     aria-hidden="true"
                     >◇</span
                   >
@@ -1864,15 +1958,15 @@
                   <p class="toolkit-desc">
                     My primary environment for writing and organizing code.
                   </p>
-                  <span class="toolkit-coner-icon">↗</span>
+                  <span class="toolkit-corner-icon" aria-hidden="true">↗</span>
                 </div>
               </div>
             </div>
           </div>
 
+          <!-- Currently Learning -->
           <div class="learning-card">
             <p class="learning-label">Currently Learning</p>
-
             <span class="skill-pill skill-pill-next learning-tag"
               >JavaScript</span
             >
@@ -1887,7 +1981,7 @@
       <!-- CONTACT SECTION -->
       <section id="contact" class="contact">
         <div class="container contact-inner">
-          <p class="section-marker">04 / Let's Connect</p>
+          <p class="section-marker">05 / Let's Connect</p>
           <h2 class="contact-heading">Let's build something together.</h2>
           <p class="contact-subhead">
             I'm always open to conversations about frontend development,
@@ -1897,38 +1991,45 @@
           </p>
 
           <div class="contact-grid">
+            <!-- Left: invitation + contact methods -->
             <div class="contact-panel contact-panel-info">
               <h3 class="contact-info-heading">
                 Have a project or opportunity in mind?
               </h3>
-              <p class="contact-info-subhead">I'd be happy to hear from you.</p>
+              <p class="contact-info-sub">I'd be happy to hear from you.</p>
+
               <ul class="contact-methods">
                 <li class="contact-method">
-                  <a href="mailto:mrxhaqq@gmail.com" class="contact-method-link"
-                    ><span class="contact-method-icon" aria-hidden="true"
-                      >✉</span
-                    ><span class="contact-method-text"
-                      ><span class="contact-method-label">Email</span
-                      ><span class="contact-method-value"
-                        >mrxhaqq@gmail.com</span
-                      ></span
-                    ></a
+                  <a
+                    href="mailto:mrxhaqq@gmail.com"
+                    class="contact-method-link"
                   >
+                    <span class="contact-method-icon" aria-hidden="true"
+                      >✉</span
+                    >
+                    <span class="contact-method-text">
+                      <span class="contact-method-label">Email</span>
+                      <span class="contact-method-value"
+                        >mrxhaqq@gmail.com</span
+                      >
+                    </span>
+                  </a>
                 </li>
                 <li class="contact-method">
                   <a
                     href="https://www.linkedin.com/in/abdulhaqq-shuaib-56769239b"
+                    target="_blank"
                     rel="noopener noreferrer"
                     class="contact-method-link"
-                    ><span class="contact-method-icon" aria-hidden="true"
-                      >↗</span
-                    ><span class="contact-method-text"
-                      ><span class="contact-method-label">LinkedIn</span
-                      ><span class="contact-method-value"
-                        >Connect with me</span
-                      ></span
-                    ></a
                   >
+                    <span class="contact-method-icon" aria-hidden="true"
+                      >↗</span
+                    >
+                    <span class="contact-method-text">
+                      <span class="contact-method-label">LinkedIn</span>
+                      <span class="contact-method-value">Connect with me</span>
+                    </span>
+                  </a>
                 </li>
                 <li class="contact-method">
                   <a
@@ -1936,58 +2037,62 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="contact-method-link"
-                    ><span class="contact-method-icon" aria-hidden="true"
-                      >↗</span
-                    ><span class="contact-method-text"
-                      ><span class="contact-method-label">GitHub</span
-                      ><span class="contact-method-value"
-                        >Explore my work</span
-                      ></span
-                    ></a
                   >
+                    <span class="contact-method-icon" aria-hidden="true"
+                      >↗</span
+                    >
+                    <span class="contact-method-text">
+                      <span class="contact-method-label">GitHub</span>
+                      <span class="contact-method-value">Explore my work</span>
+                    </span>
+                  </a>
                 </li>
               </ul>
             </div>
 
+            <!-- Right: form -->
             <div class="contact-panel contact-panel-form">
               <h3 class="contact-form-heading">Send a Message</h3>
-              <form action="#" class="contact-form" method="get">
+              <form class="contact-form" action="#" method="get">
                 <div class="form-field">
                   <label for="contact-name" class="form-label">Name</label>
                   <input
                     type="text"
                     id="contact-name"
-                    class="form-input"
                     name="name"
+                    class="form-input"
                     placeholder="Your name"
                     required
                   />
                 </div>
+
                 <div class="form-field">
                   <label for="contact-email" class="form-label">Email</label>
                   <input
                     type="email"
-                    id="contact-name"
-                    class="form-input"
+                    id="contact-email"
                     name="email"
+                    class="form-input"
                     placeholder="Your email address"
                     required
                   />
                 </div>
+
                 <div class="form-field">
                   <label for="contact-message" class="form-label"
                     >Message</label
                   >
                   <textarea
-                    name="message"
                     id="contact-message"
+                    name="message"
                     class="form-input form-textarea"
                     placeholder="Tell me a little about your project or opportunity..."
                     required
                   ></textarea>
                 </div>
-                <button class="btn btn-primary contact-submit" type="submit">
-                  Send message
+
+                <button type="submit" class="btn btn-primary contact-submit">
+                  Send Message
                   <svg
                     class="icon"
                     viewBox="0 0 24 24"
@@ -2009,7 +2114,7 @@
       </section>
     </main>
 
-    <!-- FOOTER SITE SECTION -->
+    <!-- FOOTER -->
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-top">
@@ -2017,11 +2122,13 @@
             <a
               href="#hero"
               class="footer-logo"
-              aria-label="Shuaib Abdulhaqq Omeiza - Home"
-              ><span class="footer-logo-script"
-                >Shuaib<span class="footer-logo-dot">.</span></span
-              ><span class="footer-logo-sub">Abdulhaqq Omeiza</span></a
+              aria-label="Shuaib Abdulhaqq Omeiza — Home"
             >
+              <span class="footer-logo-script"
+                >Shuaib<span class="footer-logo-dot">.</span></span
+              >
+              <span class="footer-logo-sub">Abdulhaqq Omeiza</span>
+            </a>
             <p class="footer-tagline">
               Frontend developer building clean and accessible web experiences.
             </p>
@@ -2034,8 +2141,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="footer-social-link"
-                >GitHub</a
               >
+                GitHub
+              </a>
             </li>
             <li>
               <a
@@ -2043,8 +2151,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="footer-social-link"
-                >LinkedIn</a
               >
+                LinkedIn
+              </a>
             </li>
             <li>
               <a href="mailto:mrxhaqq@gmail.com" class="footer-social-link"
@@ -2057,7 +2166,7 @@
         <div class="footer-divider"></div>
 
         <div class="footer-bottom">
-          <p class="footer-copyright">&copy; 2026 Shuaib Abdulhaqq Omeiza</p>
+          <p class="footer-copyright">© 2026 Shuaib Abdulhaqq Omeiza</p>
           <a href="#hero" class="footer-back-to-top">
             Back to top
             <span class="footer-back-arrow" aria-hidden="true">↑</span>
