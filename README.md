@@ -4,40 +4,48 @@ A modern, responsive portfolio website showcasing my frontend development skills
 
 ## Preview
 
-Coming soon...
+![Portfolio screenshot](./assets/images/portfolio-hero-section-screenshot.png)
 
 ## Live Demo
 
-Coming soon...
+[View Live Site](https://abdulhaqqomeiza.vercel.app/)
 
 ## Features
 
-- Responsive Design
+- Responsive layout design that adapts to mobile, tablet, and desktop
+- Clean, semantic HTML structure
 - Clean and modern user interface
-- Accessible HTML structure
+- Custom CSS styling with flexbox/Grid for layout
 - Mobile-friendly navigation
 - Smooth scrolling
-  -Easy-to-maintain code structure
+- Easy-to-maintain code structure
 
 ## Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+</p>
 
-## 📂 Project Structure
+## What I Learned
 
-```text
+Building this project helped me practice writing semantic HTML, structuring CSS with reusbale custom propertise, and building layouts with Flexbox and Grid that hold up across different screen sizes.
+
+## Project Structure
+
+```
 portfolio/
-│
 ├── assets/
+│   └── images/
+│       ├── personal-portfolio-hero-section.png
+│       └── portfolio-hero-section-screenshot.png
+├── .gitignore
 ├── index.html
-├── styles.css
+├── README.md
 ├── script.js
-└── README.md
+└── styles.css
 ```
 
-## Getting Started
+## How to Run Locally
 
 1. Clone the repository
 
@@ -47,7 +55,7 @@ git clone git@github.com:abdulhaqqomeiza/portfolio.git
 
 2. Open the project folder
 
-3. Open `index.html` in your browser
+3. Open `index.html` in your browser (no build step required, this is a plain HTML/CSS project).
 
 ## Future Imporvements
 
@@ -64,6 +72,6 @@ git clone git@github.com:abdulhaqqomeiza/portfolio.git
 
 Frontend Developer
 
-GitHub: https://github.com/abdulhaqqomeiza
+[GitHub](https://github.com/abdulhaqqomeiza)
 
-LinkedIn: https://www.linkedin.com/in/abdulhaqq-shuaib-56769239b/
+[LinkedIn](https://www.linkedin.com/in/abdulhaqq-shuaib-56769239b/)
