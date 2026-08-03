@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512"
+     height="512"
+     viewBox="0 0 512 512"
+     fill="none">
+
+    <defs>
+
+        <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+            <stop offset="0%" stop-color="#111C2D"/>
+            <stop offset="100%" stop-color="#08111F"/>
+        </radialGradient>
+
+        <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4DFFD2"/>
+            <stop offset="100%" stop-color="#14D98A"/>
+        </linearGradient>
+
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="5" result="blur"/>
+            <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+
+    </defs>
+
+    <!-- Background -->
+
+    <rect
+        width="512"
+        height="512"
+        rx="118"
+        fill="url(#bg)"/>
+
+    <!-- Orbit -->
+
+    <circle
+        cx="256"
+        cy="256"
+        r="170"
+        stroke="url(#emerald)"
+        stroke-width="4"
+        opacity=".35"/>
+
+    <!-- Orbit Glow -->
+
+    <circle
+        cx="150"
+        cy="126"
+        r="8"
+        fill="#22E6A7"
+        filter="url(#glow)"/>
+
+    <!-- Particles -->
+
+    <circle cx="120" cy="165" r="2" fill="#22E6A7"/>
+    <circle cx="136" cy="182" r="1.5" fill="#22E6A7"/>
+    <circle cx="366" cy="360" r="2" fill="#22E6A7"/>
+    <circle cx="390" cy="334" r="1.5" fill="#22E6A7"/>
+
+    <!-- Monitor -->
+
+    <rect
+        x="112"
+        y="138"
+        width="288"
+        height="176"
+        rx="20"
+        stroke="url(#emerald)"
+        stroke-width="8"
+        fill="#0E1828"/>
+
+    <!-- Screen -->
+
+    <rect
+        x="124"
+        y="150"
+        width="264"
+        height="152"
+        rx="14"
+        fill="#0B1220"/>
+
+    <!-- Bottom Bezel -->
+
+    <line
+        x1="124"
+        y1="278"
+        x2="388"
+        y2="278"
+        stroke="#1D344F"
+        stroke-width="3"/>
+
+    <!-- Power Indicator -->
+
+    <circle
+        cx="256"
+        cy="290"
+        r="4"
+        fill="#22E6A7"/>
+
+    <!-- Code Symbol -->
+
+    <path
+        d="M208 225
+           L184 205
+           L208 185"
+        stroke="url(#emerald)"
+        stroke-width="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+    <path
+        d="M304 225
+           L328 205
+           L304 185"
+        stroke="url(#emerald)"
+        stroke-width="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+    <path
+        d="M246 236
+           L266 174"
+        stroke="url(#emerald)"
+        stroke-width="10"
+        stroke-linecap="round"/>
+
+    <!-- Stand -->
+
+    <path
+        d="
+        M230 314
+        L218 366
+        H294
+        L282 314
+        Z"
+        fill="url(#emerald)"
+        opacity=".9"/>
+
+    <!-- Base -->
+
+    <rect
+        x="184"
+        y="370"
+        width="144"
+        height="16"
+        rx="8"
+        fill="url(#emerald)"/>
+
+</svg>
