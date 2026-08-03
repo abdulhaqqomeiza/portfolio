@@ -316,6 +316,11 @@ svg {
 
 /* MOBILE MENU PANEL */
 .mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 40;
   max-height: 0;
   opacity: 0;
   visibility: hidden;
